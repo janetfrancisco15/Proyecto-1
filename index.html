@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de tareas personales</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Tareas personales</h1> 
+        <p class="intro-text">Aquí puedes gestionar tus tareas diarias de manera más practica y eficiente.</p> 
+
+        <form id="task-form">
+            <div class="form-group">
+                <label for="title">Título:</label>
+                <input type="text" id="title" placeholder="Ej: Aprender un nuevo idioma" required>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Descripción:</label>
+                <textarea id="description" rows="3" placeholder="Detalles de la tarea..." required></textarea>
+            </div>
+
+            <div class="form-group-row">
+                <div class="form-group">
+                    <label for="due-date">Fecha de vencimiento:</label>
+                    <input type="date" id="due-date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="priority">Prioridad:</label>
+                    <select id="priority" required> 
+                        <option value="Alta">Alta</option>
+                        <option value="Media">Media</option>
+                        <option value="Baja">Baja</option>
+                    </select>
+                </div>
+            </div>
+
+            <p id="error-message" class="error-text"></p>
+            <button type="submit" id="submit-btn">Agregar Tarea</button>
+        </form>
+
+        <hr>
+
+        <section id="task-list-container">
+            <h2>Mis Tareas</h2>
+            <div id="tasks-wrapper" class="task-grid">
+                </div>
+        </section>
+    </div> 
+    <script src="script.js"></script>
+</body>
+</html> 
